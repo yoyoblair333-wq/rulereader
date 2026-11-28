@@ -107,3 +107,9 @@ ok = rr.view().holds(r["id"], "max_daily_loss", "<=", 500)["ok"]
 - One page per reading. Values are only what that page states for that subject; no arithmetic or unit conversion.
 - One reading per question every 10 minutes; a question's history is capped at 200 readings.
 - Testnet. MIT licence.
+
+## Build your own on GenLayer
+
+New to GenLayer? Intelligent Contracts are plain Python that can read the web and use an LLM, with validators agreeing on the result. The quickest start is [GenLayer Studio](https://studio.genlayer.com) (runs in the browser, no setup), and a full walkthrough of one of these contracts is on [dev.to](https://dev.to/yoyoblair333wq/i-built-price-protection-that-pays-out-when-ai-validators-agree-on-a-web-page-22h0).
+
+GenLayer's builder program tracks contributions on its portal. If you join, you can use my referral link: https://portal.genlayer.foundation/?ref=JTR01FHP (disclosure: I get referral credit if you sign up and ship something).
